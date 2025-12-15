@@ -1,0 +1,15 @@
+UPLOADS:
+
+First have Faces.zip folder that contain folder Faces
+Inside this subfolders (eg.23_VISHAL_SINGH)
+each subfolder conatin images(left,right,up,down,front in jpg format)
+
+
+Have test.jpg - image for testing
+pip install virtualenv
+virtualenv env
+.\env\Scripts\activate
+pip install streamlit matplotlib altair deepface mysql-connector-python opencv-python numpy scikit-learn tenserflow tf-keras
+
+
+USE GPU instead of CPU
